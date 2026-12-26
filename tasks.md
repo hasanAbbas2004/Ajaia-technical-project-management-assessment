@@ -1,6 +1,13 @@
 # Tasks: short version
 
-The full reasoning is in [submission.md](submission.md).
+The full reasoning is in [submission.md](https://github.com/hasanAbbas2004/Ajaia-technical-project-management-assessment/blob/main/submission.md).
+
+Video submission
+Video 1: https://www.loom.com/share/77dd2fedb81f4475bef7a2df14f9feb0
+Video 2: https://www.loom.com/share/f5c21092b63c48f99a117f6a3e16ff5c
+
+Repo Link: https://github.com/hasanAbbas2004/Ajaia-technical-project-management-assessment
+
 
 ## Task 1. Triage
 
@@ -76,9 +83,3 @@ Hasan
 
 **What I chose not to use.** Claude's first draft told Dana about the manual backup plan for Terminal 3. I took it out, because we haven't yet found out how serious the problem is and I didn't want to alarm the client over a plan we may not need. The email still tells Dana about the problem and the risk to the date.
 
-
-Video submission
-Video 1: https://www.loom.com/share/77dd2fedb81f4475bef7a2df14f9feb0
-Video 2: https://www.loom.com/share/f5c21092b63c48f99a117f6a3e16ff5c
-
-Repo Link: https://github.com/hasanAbbas2004/Ajaia-technical-project-management-assessment
